@@ -1,6 +1,6 @@
 from util.util import get_path, clock
 import re
-from itertools import count, product
+from itertools import product
 
 with open(get_path(), "r", encoding="utf-8") as f:
     block = [
