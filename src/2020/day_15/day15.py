@@ -12,7 +12,7 @@ def faster():
     last_spoken = int(inputs[-1])
     for i in range(len(inputs), 30000000):
         new_number = i - history.get(last_spoken, i)
-        history[last_spoken] = i + 1
+        history[last_spoken] = i
         last_spoken = new_number
 
     print(last_spoken)
